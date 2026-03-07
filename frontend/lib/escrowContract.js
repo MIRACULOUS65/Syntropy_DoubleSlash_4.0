@@ -72,24 +72,23 @@ export async function ensureAmoyNetwork(provider) {
  * Some RPC providers don't support eth_maxPriorityFeePerGas, so we handle that.
  */
 export async function getGasOverrides(provider) {
-    const minTip = ethers.parseUnits("30", "gwei");
+    const minGas = ethers.parseUnits("30", "gwei");
 
     let feeData = null;
     try {
         feeData = await provider.getFeeData();
     } catch {
-        // RPC doesn't support EIP-1559 fee methods — use hardcoded values
+        // Fallback silently if fee data fails
     }
 
-    const safeTip = feeData?.maxPriorityFeePerGas && feeData.maxPriorityFeePerGas > minTip
-        ? feeData.maxPriorityFeePerGas
-        : minTip;
-    const safeMaxFee = feeData?.maxFeePerGas && feeData.maxFeePerGas > safeTip * 2n
-        ? feeData.maxFeePerGas
-        : safeTip * 2n;
+    // Force Legacy (Type 0) transaction by using gasPrice instead of EIP-1559 maxFeePerGas
+    // This prevents the "eth_maxPriorityFeePerGas does not exist" RPC error in MetaMask
+    const safeGasPrice = feeData?.gasPrice && feeData.gasPrice > minGas
+        ? feeData.gasPrice
+        : minGas;
+        
     return {
-        maxPriorityFeePerGas: safeTip,
-        maxFeePerGas: safeMaxFee,
+        gasPrice: safeGasPrice,
     };
 }
 
