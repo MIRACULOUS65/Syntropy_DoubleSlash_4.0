@@ -1,0 +1,17 @@
+{
+  "pythonVersion": "3.12",
+  "pythonPlatform": "Linux",
+  "venvPath": "/home/sushovan/.local",
+  "extraPaths": [
+    "/home/sushovan/.local/lib/python3.12/site-packages",
+    "/usr/lib/python3/dist-packages",
+    "/usr/local/lib/python3.12/dist-packages"
+  ],
+  "typeCheckingMode": "basic",
+  "reportMissingModuleSource": "none",
+  "reportMissingImports": "none",
+  "reportUnknownMemberType": "none",
+  "reportUnknownVariableType": "none",
+  "reportUnknownArgumentType": "none",
+  "reportGeneralTypeIssues": "none"
+}

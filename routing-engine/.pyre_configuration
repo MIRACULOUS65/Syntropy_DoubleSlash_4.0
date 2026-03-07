@@ -1,0 +1,16 @@
+{
+  "source_directories": [
+    {
+      "import_root": ".",
+      "source": "."
+    }
+  ],
+  "search_path": [
+    "/home/sushovan/.local/lib/python3.12/site-packages",
+    "/usr/lib/python3/dist-packages",
+    "/usr/local/lib/python3.12/dist-packages",
+    "/usr/lib/python3.12"
+  ],
+  "strict": false,
+  "ignore_all_errors": true
+}
