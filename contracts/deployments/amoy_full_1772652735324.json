@@ -1,0 +1,12 @@
+{
+  "network": "amoy",
+  "chainId": "80002",
+  "deployer": "0x8cF19F899dd6d5f8a07F4CbD9B3412A6D10d7423",
+  "timestamp": "2026-03-04T19:32:15.323Z",
+  "contracts": {
+    "InsurancePool": "0x7395FfE6449c7bF9b75dd63E433178b998F47C88",
+    "NodeRegistry": "0xAc95C28b8D50fD5dB46C221aE4DdD202fEe90BEd",
+    "Reputation": "0x07bb88295C4475884022652F1d82EA22DD306332",
+    "Escrow": "0xE9F565A92aeA4043EeB3fe9Cd1531C59E9c0b1e3"
+  }
+}
