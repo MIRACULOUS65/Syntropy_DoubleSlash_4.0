@@ -10,7 +10,7 @@
 <h3 align="center">Decentralized Liquidity Routing Network for Physical–Digital Money</h3>
 
 <p align="center">
-  <em>"We keep money usable when systems. fail"</em>
+  <em>"We keep money usable when systems fail."</em>
 </p>
 
 <p align="center">
