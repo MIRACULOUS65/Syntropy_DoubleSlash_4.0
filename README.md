@@ -54,10 +54,10 @@ User opens SYNTROPY → clicks "Need Cash" → routing engine scores + ranks nea
 
 | Contract | Address | Purpose |
 |----------|---------|---------|
-| `Escrow.sol` | `0xE9F565...0b1e3` | Multi-sig escrow with auto-expiry, dispute resolution, and protocol fee routing |
-| `NodeRegistry.sol` | `0xAc95C2...90BEd` | Node registration, staking (min 0.001 ETH), geo-location, KYC verification, slashing |
-| `InsurancePool.sol` | `0x7395Ff...47C88` | Community insurance pool funded by protocol fees + voluntary deposits |
-| `Reputation.sol` | `0x07bb88...06332` | On-chain reputation scoring (-100 to +100) with success/dispute tracking |
+| `Escrow.sol` | `0xE9F565...0b1e3` | Multi-sig escrow with auto-expiry, dispute resolution, and protocol fee routing. |
+| `NodeRegistry.sol` | `0xAc95C2...90BEd` | Node registration, staking (min 0.001 ETH), geo-location, KYC verification, slashing. |
+| `InsurancePool.sol` | `0x7395Ff...47C88` | Community insurance pool funded by protocol fees + voluntary deposits. |
+| `Reputation.sol` | `0x07bb88...06332` | On-chain reputation scoring (-100 to +100) with success/dispute tracking. |
 
 **Key Mechanisms:**
 - **Multi-sig settlement** — funds release only when both user + node confirm
