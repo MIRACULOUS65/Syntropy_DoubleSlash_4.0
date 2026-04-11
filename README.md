@@ -11,9 +11,9 @@
 
 ## 🎥 Syntropy Demo
 
-[![Syntropy Demo Video](./frontend/WhatsApp%20Image%202026-04-11%20at%203.05.12%20PM)](https://youtu.be/wgBZpwgbURs)
+[![Syntropy Demo Video](./frontend/WhatsApp%20Image%202026-04-11%20at%203.05.12%20PM.jpeg)](https://youtu.be/wgBZpwgBURS)
 
-▶️ **[Watch Demo Video on Google Drive](https://youtu.be/wgBZpwgbURs)**
+▶️ **[Watch Demo Video on Youtube](https://youtu.be/wgBZpwgbURs)**
 
 <p align="center">
   <em>"We keep money usable when systems fail"</em>
