@@ -11,7 +11,7 @@
 
 ## 🎥 Syntropy Demo
 
-[![Syntropy Demo Video](./FRONTEND/UI%20COMPONENTS/pi/image.png)](https://youtu.be/wgBZpwgbURs)
+[![Syntropy Demo Video](./frontend/WhatsApp%20Image%202026-04-11%20at%203.05.12%20PM)](https://youtu.be/wgBZpwgbURs)
 
 ▶️ **[Watch Demo Video on Google Drive](https://youtu.be/wgBZpwgbURs)**
 
