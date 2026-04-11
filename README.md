@@ -9,6 +9,12 @@
 <h1 align="center">🔀 SYNTROPY</h1>
 <h3 align="center">Decentralized Liquidity Routing Network for Physical–Digital Money</h3>
 
+## 🎥 Syntropy Demo
+
+[![Syntropy Demo Video](./FRONTEND/UI%20COMPONENTS/pi/image.png)](https://youtu.be/wgBZpwgbURs)
+
+▶️ **[Watch Demo Video on Google Drive](https://youtu.be/wgBZpwgbURs)**
+
 <p align="center">
   <em>"We keep money usable when systems fail"</em>
 </p>
